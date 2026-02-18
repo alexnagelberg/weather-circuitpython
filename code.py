@@ -12,9 +12,7 @@ import rtc
 import time
 from private_key import private_key
 
-#host = "https://d10w76r7d2poxq.cloudfront.net/api/weather"
-host = "https://dhirayn9a2l0h.cloudfront.net/api/weather"
-#host = "http://192.168.1.250:3000/api/weather"
+host = os.getenv("HOST")
 
 i2c = busio.I2C(board.GP1, board.GP0)
 sensor = adafruit_bme680.Adafruit_BME680_I2C(i2c)
